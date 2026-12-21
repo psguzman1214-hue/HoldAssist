@@ -1,0 +1,129 @@
+{
+  "geode": "v6.0.0",
+  "gd": {
+    "mac": "2.2091"
+  },
+  "id": "v34nil.hold-assist",
+  "name": "Hold Assist",
+  "version": "v1.0.0",
+  "developer": "v34nil",
+  "description": "A practice-focused input and hold-visualization toolkit for Geometry Dash. Press Backslash to toggle the mod. Configure calibration and clearly labeled random-failure practice settings in Geode's mod settings.",
+  "repository": "https://github.com/",
+  "settings": {
+    "enabled": {
+      "name": "Mod Enabled",
+      "description": "Master switch for Hold Assist features.",
+      "type": "bool",
+      "default": true
+    },
+    "practice-only": {
+      "name": "Practice Mode Only",
+      "description": "Keep practice tools restricted to Practice Mode.",
+      "type": "bool",
+      "default": true
+    },
+    "show-visualizer": {
+      "name": "Show Hold Visualizer",
+      "description": "Display hold/input state when the visualizer is implemented.",
+      "type": "bool",
+      "default": true
+    },
+    "show-debug": {
+      "name": "Show Input Debug",
+      "description": "Show diagnostic input-state information when implemented.",
+      "type": "bool",
+      "default": false
+    },
+    "calibration-ms": {
+      "name": "Timing Calibration (ms)",
+      "description": "Calibration preference only; does not change game inputs in this starter build.",
+      "type": "int",
+      "default": 0,
+      "min": -50,
+      "max": 50,
+      "control": {
+        "slider": true,
+        "input": true
+      }
+    },
+    "menu-keybind": {
+      "name": "Toggle Hold Assist",
+      "description": "Press this key in-game to turn the mod on or off.",
+      "type": "keybind",
+      "default": "Backslash"
+    },
+    "assist-title": {
+      "type": "title",
+      "name": "Practice Assistance"
+    },
+    "input-assistance": {
+      "name": "Input Assistance",
+      "description": "Reserved for the future practice input-assistance engine; no game inputs are changed in this starter build.",
+      "type": "bool",
+      "default": false
+    },
+    "failure-title": {
+      "type": "title",
+      "name": "Random Failure Practice Simulation"
+    },
+    "random-failure": {
+      "name": "Random Failure Simulation",
+      "description": "Configuration for a future visible practice simulation. Not active in this starter build.",
+      "type": "bool",
+      "default": false
+    },
+    "failure-min": {
+      "name": "Minimum Percentage",
+      "description": "Lower bound for the planned practice failure simulation.",
+      "type": "int",
+      "default": 40,
+      "min": 1,
+      "max": 99,
+      "control": {
+        "slider": true,
+        "input": true
+      }
+    },
+    "failure-max": {
+      "name": "Maximum Percentage",
+      "description": "Upper bound for the planned practice failure simulation.",
+      "type": "int",
+      "default": 90,
+      "min": 1,
+      "max": 99,
+      "control": {
+        "slider": true,
+        "input": true
+      }
+    },
+    "failure-average": {
+      "name": "Average Death Percentage",
+      "description": "Target average percentage for the planned randomized practice simulation.",
+      "type": "int",
+      "default": 65,
+      "min": 1,
+      "max": 99,
+      "control": {
+        "slider": true,
+        "input": true
+      }
+    },
+    "failure-object": {
+      "name": "Practice Failure Object",
+      "description": "Visual object choice for the planned simulation; no object is spawned in this starter build.",
+      "type": "string",
+      "default": "Spike",
+      "one-of": [
+        "Spike",
+        "Saw",
+        "Block"
+      ]
+    },
+    "failure-each-attempt": {
+      "name": "Randomize Each Attempt",
+      "description": "Choose a new simulated failure percentage for each practice attempt when implemented.",
+      "type": "bool",
+      "default": true
+    }
+  }
+}
